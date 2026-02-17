@@ -1,0 +1,91 @@
+/* Переменные цветов */
+:root {
+    --accent-orange: #ff9914;
+    --accent-indigo: #b640ff;
+    --dark-bg: #1c1c1c;
+    --light-text: #ffffff;
+}
+
+/* Общие стили */
+body {
+    background-color: #121212;
+    color: var(--light-text);
+    font-family: 'Arial', sans-serif;
+}
+
+/* Блок 1: Профиль и проекты */
+.profile-projects .avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid var(--accent-orange);
+}
+
+.profile-projects .name {
+    color: var(--accent-indigo);
+    font-weight: bold;
+}
+
+.profile-projects .info,
+.profile-projects .description {
+    color: #ccc;
+}
+
+/* Проекты */
+.projects .project-card {
+    background-color: #1c1c1c;
+    /* совпадает с темной секцией */
+    border: 1px solid var(--accent-indigo);
+    border-radius: 10px;
+    padding: 15px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.projects .project-card:hover {
+    background-color: #2d2d2d;
+    color: #000;
+    cursor: pointer;
+}
+
+.projects .project-card .icon img {
+    border-radius: 10px;
+    border: 2px solid var(--accent-indigo);
+    transition: transform 0.3s ease;
+}
+
+.projects .project-card:hover .icon img {
+    transform: scale(1.1);
+}
+
+.projects .project-card .card-body h5 {
+    color: var(--accent-indigo);
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.projects .project-card .card-body p {
+    color: #ccc;
+    margin: 0;
+}
+
+/* Блок 2: Темная секция */
+.dark-section {
+    background-color: var(--dark-bg);
+    color: var(--light-text);
+}
+
+.btn-accent {
+    background: var(--accent-indigo);
+    border: none;
+    color: var(--light-text);
+    padding: 10px 20px;
+    transition: all 0.3s;
+}
+
+.btn-accent:hover {
+    background: var(--accent-orange);
+    color: #000;
+}
