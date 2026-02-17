@@ -89,3 +89,17 @@ body {
     background: var(--accent-orange);
     color: #000;
 }
+
+
+.anime-bio {
+    background-color: #222;
+    color: var(--light-text);
+}
+
+.anime-bio .card-title {
+    color: var(--accent-indigo);
+}
+
+.anime-char img {
+    height: auto;
+}
